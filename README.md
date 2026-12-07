@@ -1,2 +1,2 @@
-# -离散数学笔记
-整理了一系列离散数学里面的典型问题和笔记，在此特别感谢丁丁同学的帮助！
+# -Notes on Discrete Mathematics
+A collection of typical problems and notes in discrete mathematics is compiled here. Special thanks to Ding Ding for the help!
